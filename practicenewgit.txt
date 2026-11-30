@@ -2,4 +2,5 @@ hello world
 how are you
 all good if c makes changes
 changes made by branch a again and now by c
-now this are the changes made in local laptop which i will push in GitHub remote
+now this are the changes made in local laptop which i will push in GitHub 
+now i will make this changes in remote and pull it in local
